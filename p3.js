@@ -74,3 +74,27 @@ addTwo(5)
 const addTwo = function(num){
     return num + 2
 }
+const user = {
+    username: "hitesh",
+    price: 999,
+
+    welcomeMessage: function() {
+        console.log(`${this.username} , welcome to website`);
+        console.log(this);
+    }
+
+}
+const chai =  () => {
+    let username = "hitesh"
+    console.log(this);
+}
+
+
+(function chai(){
+    // named IIFE
+    console.log(`DB CONNECTED`);
+})();
+
+( (name) => {
+    console.log(`DB CONNECTED TWO ${name}`);
+} )('hitesh')
